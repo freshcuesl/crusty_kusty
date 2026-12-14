@@ -12,13 +12,13 @@
     "icons": "pwa-assets-generator"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.64.0",
-    "@types/react": "^19.3.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vite-pwa/assets-generator": "^2.0.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "vite": "^8.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2",
     "vite-plugin-pwa": "^2.0.0",
     "workbox-window": "^7.4.1"
   },
@@ -27,14 +27,14 @@
     "@cs/core": "*",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@fontsource/inter": "^5.3.0",
-    "@fontsource/plus-jakarta-sans": "^5.3.0",
-    "@mui/icons-material": "^9.5.0",
-    "@mui/material": "^9.5.0",
-    "@sentry/react": "11.9.0",
-    "@supabase/supabase-js": "^2.118.0",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
+    "@sentry/react": "11.27.0",
+    "@supabase/supabase-js": "^2.120.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.4.0"
+    "react-router": "^7.18.7"
   }
 }
